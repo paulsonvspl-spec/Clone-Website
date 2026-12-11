@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David & Sons.co | AI Automation & Custom Software Company</title>
+  <meta name="description" content="David & Sons.co builds custom enterprise AI agents, workflow automation, and full-stack software with 100% client code ownership and zero vendor lock-in.">
+  <meta name="keywords" content="best ai company, best software company, best automation company, best it company, best ai agents company, software company near me, it company near me, ai company near me, automation company near me, best it services company, custom software development, sovereign ai, autonomous ai agents, workflow automation, cloud devops, enterprise software engineering, david and sons, davidandsons.co">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://davidandsons.co/">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=geist@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='sans-serif' fill='white'>D</text></svg>">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo" style="display: flex; align-items: center; gap: 14px;">
+        <img src="images/logo.png" alt="David & Sons.co" style="height: 52px; width: auto;">
+        <span style="font-weight: 700; letter-spacing: 0.5px;">David & Sons.co</span>
+      </a>
+      <div class="mobile-bar-actions" id="mobileBarActions">
+        <a href="#" class="btn-mobile-login" id="mobileBarLogin">Log In</a>
+        <a href="#" class="btn-mobile-demo">Demo</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#roi">ROI Calculator</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#cases">Case Studies</a>
+        <a href="#industries">Industries</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#careers">Careers</a>
+        <a href="#newsroom">Newsroom</a>
+        <a href="#" id="loginLink" class="desktop-only-auth">Login</a>
+        <a href="#" id="signupLink" class="desktop-only-auth">Sign Up</a>
+        <a href="#" class="btn btn-sm btn-primary desktop-only-auth">Book Free Consultation</a>
+      </div>
+    </div>
+  </nav>
+  
+  <main>
+    <!-- HERO SECTION (simplified) -->
+    <section class="hero" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-label"><span class="live-status-dot"></span> <span>The Sovereign Enterprise AI Partner &bull; Built on Trust &amp; 100% Code Ownership</span></div>
+          <h1 class="hero-headline">Own Your Intelligence.<br>Deploy Custom Enterprise AI in Weeks.</h1>
+          <p class="hero-subheadline">Production autonomous AI agents, enterprise workflow automation pipelines, and custom software engineered on absolute trust &mdash; 100% Git &amp; IP ownership with zero Big Tech lock-in.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary btn-lg">Schedule Free 15-Min AI Audit</a>
+          </div>
+          <div class="hero-trust-bar">
+            <div class="hero-trust-item"><span>Global Delivery: US, UK, Ireland, Europe &amp; India</span></div>
+            <div class="hero-trust-item"><span>Actionable Architecture Blueprint in 24h</span></div>
+            <div class="hero-trust-item"><span>100% Client Git Ownership &amp; Zero Lock-in</span></div>
+            <div class="hero-trust-item"><span>Confidential &amp; Strict NDA Protected</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="images/hero-visual.png" alt="AI Node Pipeline Demo" class="hero-demo-img" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI CALCULATOR (simplified, functional) -->
+    <section class="roi-section section-padding" id="roi">
+      <div class="container">
+        <div class="roi-grid">
+          <div class="roi-info">
+            <div class="section-label">Financial Impact</div>
+            <h2 class="section-title">Calculate Your<br>\"Manual Work\" Tax.</h2>
+            <p class="section-subtitle">Repetitive tasks aren't just annoying — they are a direct tax on your growth. See how much your business is losing to manual operations.</p>
+            <div class="roi-inputs">
+              <div class="input-group">
+                <label>Number of Employees</label>
+                <input type="number" id="employees" value="10" min="1">
+              </div>
+              <div class="input-group">
+                <label id="rateLabel">Avg. Hourly Rate ($)</label>
+                <input type="number" id="rate" value="65" min="1">
+              </div>
+              <div class="input-group">
+                <label>Manual Hours/Week (Per Person)</label>
+                <input type="number" id="hours" value="8" min="1">
+              </div>
+              <button class="btn btn-secondary" id="roiCalcBtn">Calculate</button>
+            </div>
+          </div>
+
+          <div class="roi-display">
+            <div class="roi-card">
+              <div class="roi-stat">
+                <span class="label">Monthly Revenue Leak</span>
+                <h3 id="monthlyWaste">$0</h3>
+              </div>
+              <div class="roi-stat">
+                <span class="label">Annual Cost of Inefficiency</span>
+                <h3 id="yearlyWaste">$0</h3>
+              </div>
+              <div class="roi-result">
+                <span class="label">Potential Annual Savings</span>
+                <h2 id="potentialSavings">$0</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Short) -->
+    <section class="about section-padding" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <div class="section-label">About Us</div>
+            <h2 class="section-title">We Build Systems That<br>Grow With Your Business.</h2>
+            <div class="about-text">
+              <p>David & Sons.co is a premier enterprise AI systems and custom software development company focused on empowering modern enterprises through intelligent automation and resilient digital platforms.</p>
+              <p>We design scalable AI workflows, custom web and mobile applications, and cloud DevOps architectures that eliminate inefficiencies and accelerate commercial output.</p>
+            </div>
+          </div>
+          <div class="about-visual">
+            <img src="images/logo.png" alt="About David & Sons.co" class="about-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Grid (Short, static, sample) -->
+    <section class="solutions section-padding" id="solutions">
+      <div class="container text-center">
+        <div class="section-label">Enterprise Solutions</div>
+        <h2 class="section-title">Engineered for Scale.<br>Built for Dominance.</h2>
+        <p class="section-subtitle">We architect, build, and secure enterprise-grade systems across 6 mission-critical technology pillars.</p>
+      </div>
+      <div class="container">
+        <div class="solutions-grid">
+          <div class="solution-card">
+            <img src="images/solutions/sol_ai_ml.jpg" alt="AI & ML Systems" class="solution-img" loading="lazy">
+            <h3>AI & ML Systems</h3>
+            <p>Custom LLMs, RAG, and agentic pipelines built for production.</p>
+          </div>
+          <div class="solution-card">
+            <img src="images/solutions/sol_mobile_apps.jpg" alt="Web & Mobile Apps" class="solution-img" loading="lazy">
+            <h3>Web & Mobile Apps</h3>
+            <p>Native mobile and fast web platforms for world-class UX.</p>
+          </div>
+          <div class="solution-card">
+            <img src="images/solutions/sol_cyber_security.jpg" alt="Cyber Security" class="solution-img" loading="lazy">
+            <h3>Cyber Security</h3>
+            <p>Zero-trust architectures, SOC monitoring, and compliance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" style="display: flex; align-items: center; gap: 14px; margin-bottom: 25px;">
+            <img src="images/logo.png" alt="David & Sons.co" style="height: 48px; width: auto;">
+            <span style="font-weight: 700;">David & Sons.co</span>
+          </a>
+          <p>Intelligent enterprise AI systems and custom software engineering. Automate the work. Accelerate the growth.</p>
+          <p style="margin-top: 15px; font-size: 0.9rem;">contact@davidandsons.co | +91 91588 24818</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About</a>
+          <a href="#solutions">Services</a>
+          <a href="#">Case Studies</a>
+          <a href="#industries">Industries</a>
+          <a href="#">Careers</a>
+          <a href="#">Newsroom</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 David & Sons.co. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
